@@ -1,0 +1,14 @@
+{
+  "name": "kubernetes-runtime-detection-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local, synthetic Kubernetes audit-event threat detection lab",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/cli.js fixtures/suspicious.jsonl"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
